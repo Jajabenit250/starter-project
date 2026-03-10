@@ -1,0 +1,25 @@
+{
+  "moduleFileExtensions": [
+    "js",
+    "json",
+    "ts"
+  ],
+  "rootDir": ".",
+  "testEnvironment": "node",
+  "testRegex": ".test.ts$",
+  "transform": {
+    "^.+\\.(t|j)s$": "ts-jest"
+  },
+  "transformIgnorePatterns": [
+    "node_modules/(?!(@paralleldrive/cuid2|formidable|superagent|supertest|component-emitter|fast-safe-stringify|cookiejar|semver|mime-types|combined-stream|delayed-stream)/)"
+  ],
+  "coverageDirectory": "./coverage",
+  "setupFilesAfterEnv": [
+    "jest-extended/all",
+    "./jest.setup.ts"
+  ],
+  "moduleNameMapper": {
+    "^src/(.*)": "<rootDir>/src/$1"
+  },
+  "coveragePathIgnorePatterns": ["/node_modules/", "/test/helpers/", "/src/database/"]
+}
